@@ -54,9 +54,9 @@ Each topic contains:
 - [x] Modules
 - [x] Advanced Topics
 - [x] Browser Storage
-- [ ] JSON
-- [ ] Regular Expressions
-- [ ] Best Practices
+- [x] JSON
+- [x] Regular Expressions
+- [x] Best Practices
 - [ ] Projects
 
 ---
