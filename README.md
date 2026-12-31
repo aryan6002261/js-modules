@@ -57,7 +57,7 @@ Each topic contains:
 - [x] JSON
 - [x] Regular Expressions
 - [x] Best Practices
-- [ ] Projects
+- [x] Projects
 
 ---
 
