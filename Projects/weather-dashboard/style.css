@@ -1,0 +1,153 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    background: #e8f4ff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.weather-app {
+    width: 100%;
+    max-width: 800px;
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.search-box {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    outline: none;
+}
+
+.search-box input:focus {
+    border-color: #3498db;
+}
+
+.search-box button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    background: #3498db;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.search-box button:hover {
+    background: #2980b9;
+}
+
+#status {
+    text-align: center;
+    min-height: 24px;
+    color: #d32f2f;
+    margin-bottom: 10px;
+}
+
+.current-weather {
+    background: #3498db;
+    color: white;
+    border-radius: 10px;
+    padding: 22px;
+    margin-bottom: 25px;
+}
+
+.current-weather h2 {
+    font-size: 27px;
+    margin-bottom: 5px;
+}
+
+.temperature {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 18px 0;
+}
+
+#weatherIcon {
+    font-size: 55px;
+}
+
+#temperature {
+    font-size: 45px;
+}
+
+.details {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.forecast-title {
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.forecast {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+}
+
+.forecast-card {
+    background: #f2f2f2;
+    padding: 15px 10px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.forecast-card .day {
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.forecast-card .icon {
+    font-size: 28px;
+    margin-bottom: 7px;
+}
+
+.forecast-card .temp {
+    font-weight: bold;
+    font-size: 17px;
+}
+
+@media (max-width: 650px) {
+
+    .forecast {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .details {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    #temperature {
+        font-size: 38px;
+    }
+}

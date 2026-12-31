@@ -1,0 +1,44 @@
+.sudoku-grid {
+    display: grid;
+    grid-template-columns: repeat(9, 50px);
+    grid-template-rows: repeat(9, 50px);
+    width: fit-content;
+    margin: auto;
+    border: 3px solid #212529;
+}
+
+.sudoku-cell {
+    width: 50px;
+    height: 50px;
+    text-align: center;
+    font-size: 1.4rem;
+    border: 1px solid #adb5bd;
+    outline: none;
+}
+
+.sudoku-cell:nth-child(3n) {
+    border-right: 2px solid #212529;
+}
+
+.sudoku-cell:nth-child(9n) {
+    border-right: none;
+}
+
+.sudoku-cell:nth-child(n+19):nth-child(-n+27),
+.sudoku-cell:nth-child(n+46):nth-child(-n+54) {
+    border-bottom: 2px solid #212529;
+}
+
+.sudoku-cell:focus {
+    background-color: #e7f1ff;
+}
+
+.user-number {
+    color: #212529;
+    font-weight: 600;
+}
+
+.solved-number {
+    color: #0d6efd;
+    font-weight: 600;
+}

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="weather-app">
+
+        <h1>🌦️ Weather Dashboard</h1>
+
+        <form id="searchForm" class="search-box">
+            <input type="text" id="cityInput" placeholder="Enter city name..." autocomplete="off" required>
+            <button type="submit">Search</button>
+        </form>
+
+        <p id="status"></p>
+
+        <section id="weatherResult" class="weather-result">
+
+            <div class="current-weather">
+                <div>
+                    <h2 id="cityName">New Delhi</h2>
+                    <p id="weatherDescription">Clear sky</p>
+                </div>
+
+                <div class="temperature">
+                    <span id="weatherIcon">☀️</span>
+                    <strong id="temperature">--°C</strong>
+                </div>
+
+                <div class="details">
+                    <p>Feels like: <span id="feelsLike">--</span>°C</p>
+                    <p>Humidity: <span id="humidity">--</span>%</p>
+                    <p>Wind: <span id="wind">--</span> km/h</p>
+                </div>
+            </div>
+
+            <h2 class="forecast-title">5-Day Forecast</h2>
+
+            <div id="forecast" class="forecast"></div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
